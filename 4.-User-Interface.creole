@@ -1,4 +1,4 @@
-{{Battleship/IMG_1202.JPG|arranging ships}}
-{{Battleship/IMG_1201.JPG|home page}}
-{{Battleship/IMG_1203.JPG|Game main}}
-{{Battleship/IMG_1204.JPG|scores}}
+{{Battleship/IMG_1202.JPG|arranging ships}} <br>
+{{Battleship/IMG_1201.JPG|home page}} <br>
+{{Battleship/IMG_1203.JPG|Game main}} <br>
+{{Battleship/IMG_1204.JPG|scores}} <br>
