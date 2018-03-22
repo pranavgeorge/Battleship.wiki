@@ -74,3 +74,16 @@ The final screen will show the game score once the player has completed the game
 9. When a player marks an empty square the grid turns into a cross and the player loses their turn
 10. When it is your opponent's turn to fire shots at you, each time one of your ships receives a hit the opponent will have an extra turn.
 11. Repeat steps 9-10 until one player guesses all the ships of the opponent, the game finish
+# Assets
+images:
+*** Logo of the game, company (SwinGame)
+*** Buttons
+*** background image
+*** Ships 
+*** a cross (to display an empty location)
+
+
+Sounds:
+*** hit sound
+*** missed sound (empty)
+*** background music
