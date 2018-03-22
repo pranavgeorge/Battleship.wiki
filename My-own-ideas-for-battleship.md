@@ -26,3 +26,22 @@ When a player guesses all squares which a ship has been placed in the opponent's
 
 * visual style: 2D, not a strong image-based game
 * audio style: a single tone for every move
+# Game screen and flow
+intro screen
+(Swinburne splash screen)
+
+main menu
+(new game)
+(high-score)
+(credits)
+
+in-game
+(place our own ship) <---- player1 
+(player 2 one the left---one top of the P1 base) (player 1 one the right----one top of the P2 base)
+(time limit for each move)
+
+high-score
+(the one who destroyed all the ships, wins the game)
+
+closing credits
+(our team name and details)
