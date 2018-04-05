@@ -1,5 +1,3 @@
-online code converter
-
 Telerik
 * able to convert from VB to c#, and from c# to VB
 http://converter.telerik.com/
@@ -9,7 +7,7 @@ SharpDevelop 4.4
 * supports development in c#, Visual Basic .NET and etc programming languages
 
 Developer Fusion
-* the tool from Developer Fusion <br>
+* the tool from Developer Fusion
 * but the site has not been updated in years
 https://www.developerfusion.com/tools/convert/vb-to-csharp/
 
