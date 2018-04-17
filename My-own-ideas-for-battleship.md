@@ -10,7 +10,7 @@ This game design document describes the details of a 2D war-themed guessing game
 * Pranav Gupta 101335790 
 
 
-**Title of the game**
+**Title of the game** <br>
 Battleship
 
 # Overview of the gameplay
