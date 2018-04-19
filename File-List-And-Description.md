@@ -10,7 +10,7 @@
 * Menu Controller: Handles the drawing and user interactions from the menus in the game
 * Utility Functions: Includes a number of utility methods for drawing and interacting with the mouse
 
-****Model Folder
+### Model Folder
 * AI Medium Player: A type of AI Player where it will try and destroy a ship if it has found a ship
 * Ai Option: The different AI levels
 * Attack Result: Gives the result after a shot has been made
