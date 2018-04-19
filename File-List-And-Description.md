@@ -10,6 +10,14 @@
 * Menu Controller: Handles the drawing and user interactions from the menus in the game
 * Utility Functions: Includes a number of utility methods for drawing and interacting with the mouse
 
+****Model Folder
+* AI Medium Player: A type of AI Player where it will try and destroy a ship if it has found a ship
+* Ai Option: The different AI levels
+* Attack Result: Gives the result after a shot has been made
+* Directions: The direction the ship can be oriented
+* Isea Grid: Allows each player to see and attack their opponents' grid
+* Result of Attack: The result of an attack
+
 ### Resources Folder
 Contains animations, fonts, images, panels, and sounds that are used in the game 
   
