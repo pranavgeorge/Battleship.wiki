@@ -1,5 +1,5 @@
 ### SRC Folder
-* Deployment Controller: Control the player's action
+* Deployment Controller: Control the player's action during the deployment phase
 * Discovery Controller: Controls the battle phase of the game
 * Ending Game Controller: Manages interactions with the player and at the end of the game
 * Game Controller: Controlling the game and managing user input
