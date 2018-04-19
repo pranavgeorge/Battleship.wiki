@@ -10,8 +10,8 @@ They are listing below under different screen of our game.
 <b>development controller</b>:
 * 2 grids below when placing the ships
 * for the arrow that changing the ship direction -
- - When you click the right arrow the ship should move right. But it's not working properly
- - Up arrow is non-functional, and cannot be clicked
+ * *  When you click the right arrow the ship should move right. But it's not working properly
+ * * Up arrow is non-functional, and cannot be clicked
 * There is no way to go back to the main menu from the playing board
 
 <b>Gameplay screen</b>:
