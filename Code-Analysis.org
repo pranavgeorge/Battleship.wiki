@@ -13,7 +13,7 @@ There are 7 different states of the game, they are =ViewingMainMenu=, =ViewingGa
 
 When the player chooses the setup button, it leads to the =AlteringSettings= state. As same as the scores button leads to our scoreboard, a =ViewingHighScores= state.
 
-=ViewingGameMenu=, the Game Menu only appear when pressing escape key during Deploying and Discovering states, it contains three options, they are Return, return to the previous state, Surrender, to surrender the game, and Quit, to quit the game.
+=ViewingGameMenu=, the Game Menu only appear when pressing escape key during =Deploying= and =Discovering= states, it contains three options, they are Return, return to the previous state, Surrender, to surrender the game, and Quit, to quit the game.
 
 =Deploying=, a deployment controller is from player to control before the game starts, it involves selecting the ship type, deploying the ships, changing the ship direction, also randomizing the deployment. There’s also a Play button to end the deployment, which switching the current state to =Discovering= state.
 
