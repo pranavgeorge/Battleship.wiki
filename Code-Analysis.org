@@ -36,3 +36,21 @@ The arrow keys, orient the ship placing direction. The same function as clicking
 Therefore, pressing the R key on the keyboard is as same as clicking the rotation button on the screen, it calls the =RandomizeDeployment= method from the =player.cs= to randomize the deployment, for the player who wishes to have a random desk instead of manually deploying the ships themselves. 
 
 Lastly, the play button, allows the player to head to the gameplay, switching the current state to =Discovering= state.
+
+Beside the input control, there’s also a method to draw the deployment screen, for showing the field and the ships that the player can deploy, initializing in =DrawDeployment= method. 
+
+
+** HighScoreController.cs
+
+This class handles the =ViewingHighScores= state, keeps the top ten players name and score.
+
+Firstly, to create a list to store the scores, using =LoadScores= method to load the scores from the highscores text file.
+A =SaveScores= method to save the scores back to the highscores text file
+
+Therefore, a =DrawHighScores= method to draw the high scores to the screen, a =HandleHighScoreInput= method to end the current state, by clicking either left or right mouse button, an escape key, or enter key.
+
+
+Lastly, there’s a method called =ReadHighScore=, this method is to check whether the score of last game is higher than anyone of the high score list, then read the player name from the user, afterward the player will be able to view their personal score from the scoreboard.
+
+Below is an example of having the highest score in the scoreboard.
+
