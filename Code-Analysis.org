@@ -4,7 +4,8 @@ This is a document of a clear code analysis of the code base.
 ** GameState.cs and MenuController.cs
 
 It is an enumeration file that contains a list of states of the battleship game. It is used to control the state switching and displaying the view to the player.
-[[Battleship/Images/ss3-game-state.PNG]]
+
+[[Battleship/Images/ss3-game-state.PNG]]Battleship/Images/ss3-game-state.PNG
 
 There are 7 different states of the game, they are ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
 
