@@ -4,8 +4,7 @@ This is a document of a clear code analysis of the code base.
 ** GameState.cs and MenuController.cs
 
 It is an enumeration file that contains a list of states of the battleship game. It is used to control the state switching and displaying the view to the player.
-
-[[ss3-game-state.PNG]]
+[[Battleship/Images/ss3-game-state.PNG]]
 
 There are 7 different states of the game, they are ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
 
@@ -31,7 +30,7 @@ Therefore, the escape key is also working on other screens, such as pressing in 
 
 The arrow keys, orient the ship placing direction. The same function as clicking the arrow button with the mouse. Pressing up or down arrow to oriented the ship to a vertical direction, pressing left or right arrow to oriented the ship to the horizontal direction. 
 
-[[ss4-direction.PNG]]
+[[Battleship/Images/ss4-direction.PNG]]
 
 Therefore, pressing the R key on the keyboard is as same as clicking the rotation button on the screen, it calls the RandomizeDeployment method from the player.cs to randomize the deployment, for the player who wishes to have a random desk instead of manually deploying the ships themselves. 
 
