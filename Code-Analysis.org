@@ -7,7 +7,7 @@ It is an enumeration file that contains a list of states of the battleship game.
 
 [[https://github.com/pranavgeorge/Battleship/blob/master/Images/ss3-game-state.PNG?raw=true]]
 
-There are 7 different states of the game, they are ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
+There are 7 different states of the game, they are =ViewingMainMenu=, =ViewingGameMenu=, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
 
 ViewingMainMenu is our main menu, in this state, the player can either choose to play the game, to set up the difficulty of the game, to switch to the game’s scoreboard, or to quit the game. These 4 options are linking with the PerformMainMenuAction method from the MenuController.cs file.
 
