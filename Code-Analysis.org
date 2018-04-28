@@ -1,0 +1,36 @@
+This is a document of a clear code analysis of the code base.
+
+
+GameState.cs and MenuController.cs
+
+It is an enumeration file that contains a list of states of the battleship game. It is used to control the state switching and displaying the view to the player.
+
+
+
+There are 7 different states of the game, they are ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
+
+ViewingMainMenu is our main menu, in this state, the player can either choose to play the game, to set up the difficulty of the game, to switch to the game’s scoreboard, or to quit the game. These 4 options are linking with the PerformMainMenuAction method from the MenuController.cs file.
+
+When the player chooses the setup button, it leads to the AlteringSettings state. As same as the scores button leads to our scoreboard, a ViewingHighScores state.
+
+ViewingGameMenu, the Game Menu only appear when pressing escape key during Deploying and Discovering states, it contains three options, they are Return, return to the previous state, Surrender, to surrender the game, and Quit, to quit the game.
+
+Deploying, a deployment controller is from player to control before the game starts,  It involves selecting the ship type, deploying the ships, changing the ship direction, also randomizing the deployment. There’s also a Play button to end the deployment, which switching the current state to Discovering state.
+
+Discovering state is our gameplay state, where the player actually playing the game, to achieve victory.
+
+Lastly, the Quitting state is basically to tell the program to quit the game.
+
+In DeploymentController.cs
+It handles user input for the deployment phase of the game, it is the Deploying state of the game.
+
+A public static method called HandleDeploymentInput to handle both keyboard and mouse input. Such as clicking the mouse, pressing the escape key, arrow keys, R key.
+
+The escape key is leading to another file, to call an AddNewState method from GameController.cs, it used to switch between the display of the game state, in this case, the state would become ViewingGameMenu, the Viewing Game Menu contains three options, they are Return, return to the previous state, Surrender, to surrender the game, and Quit, to quit the game.
+Therefore, the escape key is also working on other screens, such as pressing in the Main Menu, the program will close instantly. 
+
+The arrow keys, orient the ship placing direction. The same function as clicking the arrow button with the mouse. Pressing up or down arrow to oriented the ship to a vertical direction, pressing left or right arrow to oriented the ship to the horizontal direction. 
+
+Therefore, pressing the R key on the keyboard is as same as clicking the rotation button on the screen, it calls the RandomizeDeployment method from the player.cs to randomize the deployment, for the player who wishes to have a random desk instead of manually deploying the ships themselves. 
+
+Lastly, the play button, allows the player to head to the gameplay, switching the current state to Discovering state.
