@@ -54,3 +54,15 @@ Lastly, there’s a method called =ReadHighScore=, this method is to check wheth
 
 Below is an example of having the highest score in the scoreboard.
 
+** MenuController.cs
+
+This class is to handle the main menu of Battleship game.
+
+ 
+First of all, it draws the main menu, the menu buttons to the screen. A boolean method called =IsMouseOverButton= to determine if the mouse is over any button in the main menu.
+
+Once a button has been clicked, a =PerformMenuAction=, =PerformMainMenuAction= methods would perform the associated action.
+
+If the player clicked the setup menu, a =PerformSetupMenuAction= method would switch the current state to =AlteringSettings= state, to identify the difficulty.
+
+
