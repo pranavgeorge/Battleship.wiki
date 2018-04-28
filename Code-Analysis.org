@@ -1,11 +1,11 @@
 This is a document of a clear code analysis of the code base.
 
 
-GameState.cs and MenuController.cs
+** GameState.cs and MenuController.cs
 
 It is an enumeration file that contains a list of states of the battleship game. It is used to control the state switching and displaying the view to the player.
 
-
+[[ss3-game-state.PNG]]
 
 There are 7 different states of the game, they are ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSetting, Deploying, Discovering, EndingGame, and Quitting.
 
@@ -21,7 +21,7 @@ Discovering state is our gameplay state, where the player actually playing the g
 
 Lastly, the Quitting state is basically to tell the program to quit the game.
 
-In DeploymentController.cs
+** DeploymentController.cs
 It handles user input for the deployment phase of the game, it is the Deploying state of the game.
 
 A public static method called HandleDeploymentInput to handle both keyboard and mouse input. Such as clicking the mouse, pressing the escape key, arrow keys, R key.
@@ -30,6 +30,8 @@ The escape key is leading to another file, to call an AddNewState method from Ga
 Therefore, the escape key is also working on other screens, such as pressing in the Main Menu, the program will close instantly. 
 
 The arrow keys, orient the ship placing direction. The same function as clicking the arrow button with the mouse. Pressing up or down arrow to oriented the ship to a vertical direction, pressing left or right arrow to oriented the ship to the horizontal direction. 
+
+[[ss4-direction.PNG]]
 
 Therefore, pressing the R key on the keyboard is as same as clicking the rotation button on the screen, it calls the RandomizeDeployment method from the player.cs to randomize the deployment, for the player who wishes to have a random desk instead of manually deploying the ships themselves. 
 
