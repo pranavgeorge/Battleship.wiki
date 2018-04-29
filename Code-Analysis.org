@@ -1,5 +1,6 @@
 This is a document of a clear code analysis of the code base.
 
+* Menu Controlling
 
 ** GameState.cs and MenuController.cs
 
@@ -64,5 +65,28 @@ First of all, it draws the main menu, the menu buttons to the screen. A boolean 
 Once a button has been clicked, a =PerformMenuAction=, =PerformMainMenuAction= methods would perform the associated action.
 
 If the player clicked the setup menu, a =PerformSetupMenuAction= method would switch the current state to =AlteringSettings= state, to identify the difficulty.
+
+
+* In-Game Controlling
+
+** AIPlayer.cs, AiMediumPlayer.cs, AIHardPlayer.cs
+
+All three of them are representing the different type of player. All of the AI is trying to reduce the probability of the human getting victory. We could describe them as the dumbest person, a normal person, and the smartest person in a game.
+
+In =AIPlayer= class, it randomly deploys ships and randomly shooting ships.
+This AI class is not considering any conditions to achieve victory, but there are some override methods to control the attack, and some method to understanding its current location, like a =Location= method to get the row and column. So other AI player class could base on the last shot location and the attack result, to process another hit.
+
+=AIMediumPlayer= class is the medium difficulty for the game. It tries and destroys if it has found a ship, there are two enumerators for AI states, =Searching=, and =TargetingShip=. 
+
+The AI will know the directions of the ships when it has found 2 ships tiles and will try to destroy the ship when a ship is found. If that ship is not destroyed, it will shoot the other way. Within the class, there are lots of conditions to check whether the computer player has shot the ship or not, if so, the AI will control the computer to process hit on the same row / same column, by running the =ProcessHit= method. 
+
+=AIHardPlayer= class is the hardest difficulty for the game. In this most difficult AI, we have 3 enumerator states for the AI to win the game, firstly, starts at =Searching= state, whenever the game starts, the AI is in this state, to search for its next target, when a target is found, the AI state becoming =TargetingShip= state and =HittingShip= state, then process a =AddTarget= method to add a targets for the computer player, so that it will continue to shoot onto the stack, a =MoveToTopOfStack= method is also controlling the stack.
+
+
+** AttackResult.cs, ResultOfAttack.cs
+
+This class handles the result of the attack. First, to get the attack result which based on our enumeration class, if the player hit something, the =ResultOfAttack= enumeration class would return a Hit to class =AttackResult=, and when the player missed, would return Miss, as same as =Destroyed=, =ShotAlready=, and =GameOver=.
+Therefore, if the attack result is returning a Hit, the =AIPlayer= will continue its =Attack= method, allow the player to attack until a miss.
+This class is also controlling the attack status which displaying at the bottom of the Battleship game.
 
 
